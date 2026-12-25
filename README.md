@@ -55,7 +55,6 @@
 
 ### Contribution Graph
 
-![Pac-Man Contribution Graph](https://raw.githubusercontent.com/hanzilahassan4567/hanzilahassan4567/output/pacman-contribution-graph.svg)
 
 
 
