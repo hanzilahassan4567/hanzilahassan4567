@@ -48,14 +48,17 @@
 
 ---
 
-### Contribution & Coding Rhythm
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=22C55E&center=true&vCenter=true&random=false&width=700&lines=Consistent+Commits+%E2%96%A0%E2%96%A0%E2%96%A0%E2%96%A0%E2%96%A1+Data+Science+%2B+ML+Momentum;C+%26+C%2B%2B+Foundational+Logic+%E2%86%92+Python+%26+TensorFlow+Models" alt="Contribution Rhythm" />
-</p>
 
 * **Public Activity (`data-verve`):** Active Data Science, NumPy, Pandas, Scikit-Learn, and TensorFlow work appears on public charts.
-* **C & C++ Contributions:** Prior C and C++ practice (`my-c-programs`) stays private for safety, while C and C++ remain visible right here in my stack and coding background.
+
+
+### Contribution Graph
+
+![Pac-Man Contribution Graph](https://raw.githubusercontent.com/hanzilahassan4567/hanzilahassan4567/output/pacman-contribution-graph.svg)
+
+
+
 
 
 
