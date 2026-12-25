@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hehe_kya_hua
+# Hanzila hassan
 ### Data Scientist in Progress · Machine Learning · Deep Learning
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&random=false&width=680&lines=Turning+Raw+Data+into+Smart+Models;EDA+%26+Visualizations+with+Matplotlib+%26+Seaborn;ML+%26+Neural+Networks+with+Scikit-Learn+%26+TensorFlow;Roots+in+C+%2C+C%2B%2B+%26+Python" alt="Typing SVG" />
